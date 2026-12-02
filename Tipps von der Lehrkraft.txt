@@ -1,0 +1,93 @@
+# **Hinweise zur Vorbereitung auf die Klassenarbeit**
+
+Die folgenden Hinweise unterstützen euch bei der Bearbeitung. Sie enthalten keine konkreten Lösungen zu den Aufgaben.
+
+## **Aufgabe 1: Sicherheitsvorfall und IT-Management**
+
+### **Hauptprobleme erkennen**
+
+Lest das Szenario genau und markiert:
+
+- die Ursache des Sicherheitsvorfalls,
+- die technischen Auswirkungen,
+- die Auswirkungen auf das Projekt und den Geschäftsbetrieb.
+
+Formuliert nicht nur einzelne Begriffe wie „Malware“, sondern beschreibt jeweils kurz, warum dies ein Problem darstellt.
+
+### **IT-Management-Prozesse beschreiben**
+
+Beschreibt bei jedem Prozess:
+
+1. Welches Ziel verfolgt der Prozess?
+2. Welche Aufgaben werden durchgeführt?
+3. Wie hilft der Prozess bei dem geschilderten Vorfall?
+
+**Zur Orientierung:**
+
+- Ein Prozess befasst sich mit der schnellen Behandlung einer aktuellen Störung.
+- Ein anderer Prozess untersucht die tiefe liegende Ursache und soll eine Wiederholung verhindern.
+
+### **Sofortmaßnahme**
+
+Eine Sofortmaßnahme soll:
+
+- kompromittierte Systeme vom sicheren Bereich trennen,
+- und weitere.
+
+Nennt eine konkrete Maßnahme und erklärt kurz deren Zweck.
+
+## **Aufgabe 2a: Verfügbarkeit berechnen**
+
+Geht schrittweise vor:
+
+1. Berechnet die Anzahl der Tage pro Jahr.
+2. Wandelt die Jahreszeit vollständig in Minuten um.
+3. Berechnet den nicht verfügbaren Prozentanteil: 100%garantierte Verfügbarkeit
+4. Berechnet die maximal zulässige Ausfallzeit.
+
+Achtet darauf, dass Prozentwerte vor der Multiplikation korrekt umgerechnet werden.
+
+## **Aufgabe 2b: Prozessarten zuordnen**
+
+Prüft bei jeder Tätigkeit, welchen Zweck sie für das betrachtete Unternehmen erfüllt.
+
+### **Kernprozess**
+
+- trägt unmittelbar zur eigentlichen Leistung oder Wertschöpfung des Unternehmens bei,
+- erzeugt eine Leistung für einen Kunden.
+
+### **Unterstützungsprozess**
+
+- ermöglicht oder unterstützt die Durchführung der Kernprozesse,
+- umfasst beispielsweise IT-Betrieb, Wartung, Personalwesen oder Beschaffung.
+
+### **Managementprozess**
+
+- steuert das Unternehmen langfristig,
+- umfasst Entscheidungen, Strategien, Ziele, Investitionen und Kontrollen.
+
+**Wichtig:** Betrachtet immer, für welches Unternehmen die Zuordnung vorgenommen wird. Dieselbe Tätigkeit kann bei einem IT-Dienstleister anders einzuordnen sein als bei einem Fahrzeughersteller.
+
+## **Aufgabe 3: BPMN-Prozess verstehen**
+
+### **Lanes untersuchen**
+
+Lanes zeigen, wer für einen Prozessschritt verantwortlich ist.
+
+Geht bei jeder Lane so vor:
+
+1. Namen der Lane ablesen.
+2. Aktivitäten innerhalb der Lane betrachten.
+3. Aufgabe der Organisationseinheit in einem kurzen Satz zusammenfassen.
+4. Kommunikation mit dem Zulieferer analysieren
+5. Elemente im Diagramm suchen und analysieren
+
+## **Allgemeine Bearbeitungshinweise**
+
+- Verwendet die Fachbegriffe aus dem Unterricht.
+- Antwortet knapp, aber vollständig.
+- Begründet Zuordnungen mit einem Satz.
+- Achtet auf die geforderte Einheit.
+- Rundet Berechnungen erst am Ende.
+- Bezieht euch bei Aufgabe 3 ausdrücklich auf das BPMN-Diagramm.
+- Schreibt bei mehrteiligen Fragen zu jedem Teil eine eigene Antwort.
