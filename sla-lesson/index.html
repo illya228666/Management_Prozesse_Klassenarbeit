@@ -11,49 +11,47 @@
 <body>
   <header class="topbar">
     <div class="shell topbar-inner">
-      <span class="course"><span class="course-mark" aria-hidden="true"></span> IT-Service-Management</span>
-      <button class="locale" id="locale-toggle" type="button" aria-controls="locale-help" aria-expanded="false">
-        <span aria-hidden="true">RU</span> Hilfe auf Russisch
-      </button>
+      <span class="course"><span class="course-mark" aria-hidden="true"></span> <span data-text="course">IT-Service-Management</span></span>
+      <div class="language-switch" role="group" data-aria="language" aria-label="Sprache des Lernmoduls">
+        <button class="locale" type="button" data-lang="ru" lang="ru" aria-pressed="false">Русский</button>
+        <button class="locale" type="button" data-lang="de" lang="de" aria-pressed="true">Deutsch</button>
+      </div>
     </div>
   </header>
 
   <main class="shell">
-    <aside class="locale-help" id="locale-help" lang="ru" hidden>
-      <h2>Краткая помощь</h2>
-      <p><strong>Verfügbarkeit</strong> — доступность, <strong>Ausfallzeit</strong> — время простоя. Переведи год в минуты, вычти доступность из 100&nbsp;%, переведи разность в долю и умножь на число минут. В упражнении введи число и выбери единицу измерения. Можно использовать запятую или точку.</p>
-    </aside>
-
     <header class="intro">
-      <p class="lesson-meta">SLA &amp; Verfügbarkeit <span aria-hidden="true">·</span> ca. 5 Minuten</p>
-      <h1>Maximal zulässige<br class="title-break"> Ausfallzeit berechnen</h1>
-      <p>Wie lange darf ein Dienst laut Service Level Agreement (SLA) ausfallen?</p>
+      <p class="lesson-meta"><span data-text="meta">SLA &amp; Verfügbarkeit · ca. 5 Minuten</span></p>
+      <h1><span data-text="title">Maximal zulässige Ausfallzeit berechnen</span></h1>
+      <p data-text="intro">Wie lange darf ein Dienst laut Service Level Agreement (SLA) ausfallen?</p>
     </header>
 
     <div class="lesson-grid">
       <section class="method" aria-labelledby="method-title">
-        <h2 id="method-title">Der Rechenweg</h2>
-        <p>Ein SLA legt fest, wie viel Prozent der vereinbarten Zeit ein Dienst verfügbar sein muss. Der Rest ist die erlaubte Ausfallzeit.</p>
+        <h2 id="method-title" data-text="method">Der Rechenweg</h2>
+        <p data-text="methodBody">Ein SLA legt fest, wie viel Prozent der vereinbarten Zeit ein Dienst verfügbar sein muss. Der Rest ist die erlaubte Ausfallzeit.</p>
         <ol class="steps">
-          <li><div><strong>Zeitraum in Minuten umrechnen</strong><br>365 Tage × 24 Stunden × 60 Minuten = 525.600 Minuten</div></li>
-          <li><div><strong>Nichtverfügbarkeit als Anteil berechnen</strong><br>(100 − Verfügbarkeit in Prozent) ÷ 100</div></li>
-          <li><div><strong>Gesamtzeit mit dem Anteil multiplizieren</strong><br>Erst am Ende runden, wenn die Aufgabe es verlangt.</div></li>
+          <li><div><strong data-text="step1">Zeitraum in Minuten umrechnen</strong><br><span data-text="step1Body">365 Tage × 24 Stunden × 60 Minuten = 525.600 Minuten</span></div></li>
+          <li><div><strong data-text="step2">Nichtverfügbarkeit als Anteil berechnen</strong><br><span data-text="step2Body">(100 − Verfügbarkeit in Prozent) ÷ 100</span></div></li>
+          <li><div><strong data-text="step3">Gesamtzeit mit dem Anteil multiplizieren</strong><br><span data-text="step3Body">Erst am Ende runden, wenn die Aufgabe es verlangt.</span></div></li>
         </ol>
       </section>
 
       <section class="example" aria-labelledby="example-title">
-        <p class="example-label">Rechenbeispiel</p>
-        <h2 id="example-title">99,999 <span>%</span></h2>
-        <p class="example-availability">Verfügbarkeit im 365-Tage-Jahr bei 24/7-Betrieb</p>
+        <p class="example-label" data-text="example">Rechenbeispiel</p>
+        <h2 id="example-title"><span id="example-percent">99,999</span> <span>%</span></h2>
+        <p class="example-availability" data-text="exampleAvailability">Verfügbarkeit im 365-Tage-Jahr bei 24/7-Betrieb</p>
+        <label class="example-range-label" for="example-availability" data-text="rangeLabel">Verfügbarkeit einstellen</label>
+        <input class="example-range" id="example-availability" type="range" min="99.99" max="100" step="0.001" value="99.999" aria-valuetext="99,999 %">
         <dl class="calculation">
-          <div><dt>Nicht verfügbar</dt><dd>100 % − 99,999 % = 0,001 %</dd></div>
-          <div><dt>Als Anteil</dt><dd>0,001 ÷ 100 = 0,00001</dd></div>
-          <div><dt>Ausfallzeit</dt><dd>525.600 min × 0,00001 = <strong>5,256 min</strong></dd></div>
+          <div><dt data-text="missing">Nicht verfügbar</dt><dd id="example-missing">100 % − 99,999 % = 0,001 %</dd></div>
+          <div><dt data-text="portion">Als Anteil</dt><dd id="example-portion">0,001 ÷ 100 = 0,00001</dd></div>
+          <div><dt data-text="downtime">Ausfallzeit</dt><dd><span id="example-work">525.600 min × 0,00001 = </span><strong id="example-result">5,256 min</strong></dd></div>
         </dl>
-        <figure class="scale" aria-label="Vergrößerte Minutenskala von null bis zehn. Die zulässige Ausfallzeit beträgt 5,256 Minuten pro Jahr.">
-          <figcaption>Ausfallzeit im Detail <span>Skala bis 10 min</span></figcaption>
-          <div class="scale-track" aria-hidden="true"><div class="scale-fill"></div><span class="scale-marker"></span></div>
-          <div class="scale-ticks" aria-hidden="true"><span>0</span><span>5</span><span>10 min</span></div>
+        <figure class="scale" id="example-scale" aria-label="Zulässige Ausfallzeit: 5,256 Minuten pro Jahr.">
+          <figcaption><b data-text="scale">Ausfallzeit im Detail</b><span data-text="scaleLimit">Skala bis 60 min</span></figcaption>
+          <div class="scale-track" aria-hidden="true"><div class="scale-fill"></div></div>
+          <div class="scale-ticks" aria-hidden="true"><span>0</span><span>30</span><span data-text="scaleEnd">60 min</span></div>
         </figure>
       </section>
     </div>
@@ -67,20 +65,20 @@
       <div class="practice-controls">
         <form id="answer-form" novalidate>
           <div class="answer-fields">
-            <label for="answer">Ausfallzeit
-              <input id="answer" name="answer" type="text" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="Zahl eingeben" required>
+            <label for="answer"><span data-text="downtime">Ausfallzeit</span>
+              <input id="answer" name="answer" type="text" inputmode="decimal" autocomplete="off" maxlength="24" placeholder="Zahl eingeben" data-placeholder="placeholder" required>
             </label>
-            <label for="unit">Einheit
+            <label for="unit"><span data-text="unit">Einheit</span>
               <select id="unit" name="unit" required>
-                <option value="">Auswählen</option>
-                <option value="min">Minuten</option>
-                <option value="h">Stunden</option>
-                <option value="s">Sekunden</option>
+                <option value="" data-text="choose">Auswählen</option>
+                <option value="min" data-text="min">Minuten</option>
+                <option value="h" data-text="h">Stunden</option>
+                <option value="s" data-text="s">Sekunden</option>
               </select>
             </label>
           </div>
           <div class="actions">
-            <button type="submit" class="primary">Antwort prüfen</button>
+            <button type="submit" class="primary" data-text="check">Antwort prüfen</button>
             <button type="button" class="secondary" id="hint-button" aria-expanded="false" aria-controls="hint">Tipp anzeigen</button>
           </div>
         </form>
@@ -90,11 +88,11 @@
       </div>
       <div class="summary" id="summary" hidden>
         <ol id="results"></ol>
-        <button type="button" id="restart-button" class="primary">Noch einmal üben</button>
+        <button type="button" id="restart-button" class="primary" data-text="again">Noch einmal üben</button>
       </div>
     </section>
 
-    <footer><a href="../study-materials/02a-sla.md">Unterrichtsmaterial zu SLA und Verfügbarkeit</a></footer>
+    <footer><a href="../study-materials/02a-sla.md" data-text="source">Unterrichtsmaterial zu SLA und Verfügbarkeit</a></footer>
   </main>
 </body>
 </html>

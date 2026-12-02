@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IT-Management</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="content.js"></script>
+  <script defer src="extra.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <strong class="brand">IT-Management</strong>
+      <div class="locale"><label id="languageLabel" for="language"></label><select id="language">
+        <option value="ru" lang="ru">Русский</option><option value="de" lang="de">Deutsch</option>
+      </select></div>
+      <h2 id="topicsTitle"></h2>
+      <nav id="topics"></nav>
+      <div class="sidebar-progress"><label id="progressLabel" for="progress"></label><progress id="progress"></progress></div>
+    </aside>
+    <main>
+      <h1 id="title"></h1>
+      <div class="lesson-grid">
+        <section class="card" id="concept" aria-labelledby="concept-title"></section>
+        <section class="card" id="panel" aria-labelledby="exercise-title"></section>
+      </div>
+      <footer id="sources"></footer>
+    </main>
+  </div>
+</body>
+</html>

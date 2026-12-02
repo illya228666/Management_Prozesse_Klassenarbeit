@@ -26,10 +26,6 @@ button { min-height: 44px; }
 .course-mark { width: 28px; height: 28px; border-radius: 8px; background: var(--dark); display: grid; place-items: center; flex: none; }
 .course-mark::before { content: ""; width: 13px; height: 11px; background: var(--lime); clip-path: polygon(0 53%, 25% 53%, 43% 0, 62% 78%, 75% 38%, 100% 38%, 100% 56%, 84% 56%, 60% 100%, 42% 34%, 34% 71%, 0 71%); }
 .locale { background: white; border: 1px solid var(--line); color: var(--ink); border-radius: 8px; padding: 5px 11px; font-size: .84rem; font-weight: 650; }
-.locale span { color: var(--accent); margin-right: 4px; font-size: .72rem; font-weight: 800; }
-.locale-help { margin-top: 20px; padding: 16px 21px; background: #e8efe2; border-radius: 10px; }
-.locale-help h2 { font-size: 1rem; margin: 0 0 4px; }
-.locale-help p { margin: 0; }
 
 .intro { padding-block: 36px 29px; }
 .lesson-meta, .practice-label { color: var(--accent); font-size: .84rem; font-weight: 750; margin: 0 0 8px; }
@@ -61,8 +57,7 @@ h1 { margin-bottom: 12px; font-size: clamp(2.35rem, 5.2vw, 4.12rem); line-height
 .scale figcaption { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 3px 12px; font-size: .8rem; font-weight: 700; }
 .scale figcaption span { font-weight: 400; color: #d3e2d7; }
 .scale-track { position: relative; margin-top: 8px; height: 9px; border-radius: 10px; background: #527362; }
-.scale-fill { width: 52.56%; height: 100%; background: var(--lime); border-radius: inherit; }
-.scale-marker { position: absolute; top: -3px; bottom: -3px; left: 52.56%; border-left: 2px solid #f4fbf2; }
+.scale-fill { width: 8.76%; height: 100%; background: var(--lime); border-radius: inherit; }
 .scale-ticks { display: grid; grid-template-columns: 1fr 1fr 1fr; font-size: .74rem; margin-top: 3px; }
 .scale-ticks span:nth-child(2) { text-align: center; }
 .scale-ticks span:last-child { text-align: right; }
@@ -102,3 +97,9 @@ footer a { color: var(--accent); }
   .locale { font-size: .74rem; padding-inline: 6px; }
   .answer-fields { grid-template-columns: 1fr; gap: 6px; }
 }
+
+.language-switch { display: flex; gap: 5px; flex-shrink: 0; }
+.locale[aria-pressed='true'] { background: #e8efe2; border-color: var(--accent); color: var(--accent); }
+
+.example-range-label { display: block; color: #d3e2d7; font-size: .85rem; }
+.example-range { display: block; width: 100%; min-height: 26px; margin: 3px 0 12px; padding: 0; accent-color: var(--lime); cursor: pointer; }
