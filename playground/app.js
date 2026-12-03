@@ -106,6 +106,7 @@ function renderTopic() {
   $("concept").innerHTML = `<div class="concept-head"><h2 id="concept-title">${ui.study}</h2>
     <a class="mobile-jump" href="#exercise-title">${label("jump")} ↓</a></div>
     ${local(topic.theory).map(line => "<p>" + line + "</p>").join("")}${diagram()}
+    ${topic.figure ? `<details class="worksheet-figure"><summary>${label("expand")}</summary><figure><a href="${topic.figure.url}" target="_blank" rel="noopener"><img src="${topic.figure.url}" alt="${local(topic.figure.alt)}" loading="lazy"></a><figcaption>${local(topic.figure.alt)}</figcaption></figure></details>` : ""}
     ${topic.id === "sla" ? `<p><a href="../sla-lesson/index.html">${ui.slider}</a></p>` : ""}
     `;
   const expand = $("concept").querySelector("[data-expand-diagram]");

@@ -124,3 +124,9 @@ footer a { display: inline-block; margin: 0 13px 6px 0; }
   h1 { margin-bottom: 15px; }
   .lesson-grid { gap: 14px; }
 }
+
+.worksheet-figure { margin: 1rem 0; border-top: 1px solid #57617a55; padding-top: .75rem; }
+.worksheet-figure summary { cursor: pointer; font-weight: 650; }
+.worksheet-figure figure { margin: .75rem 0 0; }
+.worksheet-figure img { width: 100%; height: auto; display: block; border-radius: .5rem; }
+.worksheet-figure figcaption { margin-top: .4rem; font-size: .9rem; }
